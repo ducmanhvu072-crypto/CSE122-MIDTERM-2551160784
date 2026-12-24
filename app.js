@@ -12,4 +12,4 @@ const cartCount = document.getElementById('cart-count');
         item.quantity++;
         
     }
-        
+            
