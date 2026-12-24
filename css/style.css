@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #202832;
+}
+header {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+.logo {
+    width: 190px;
+}
+.nav-link {
+    color: #222;
+    font-weight: bold;
+}
+.cart-link {
+    color: #073d31;
+    text-decoration: none;
+    font-weight: bold;
+}
+#cart-count {
+    background: #08792e;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 9px;
+}
+#hero {
+    background: linear-gradient(90deg, rgba(0,0,0,.75), transparent),
+                url("../assets/images/banner.jpg") center/cover;
+    color: white;
+    padding: 100px 0;
+}
+.hero-text h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+.section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #073d31;
+}
+.card {
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.card img {
+    height: 210px;
+    object-fit: cover;
+}
+.card h4 {
+    color: #08792e;
+    font-weight: bold;
+}
+.btn-success {
+    background: #08792e;
+    border-color: #08792e;
+}
+.btn-success:hover {
+    background: #056324;
+}
+.cart-area {
+    background: #edf7f0;
+}
+.panel {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    min-height: 100%;
+}
+.panel h2 {
+    text-align: left;
+    font-size: 24px;
+}
+.panel label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+.panel input {
+    margin-bottom: 12px;
+}
+.total {
+    text-align: right;
+    margin-top: 20px;
+}
+.total span {
+    color: #08792e;
+}
+#message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+footer {
+    background: #073d31;
+    color: white;
+    padding: 30px 0 10px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+@media (max-width: 767px) {
+    #hero {
+        padding: 65px 0;
+    }
+    .hero-text h1 {
+        font-size: 30px;
+    }
+    .logo {
+        width: 150px;
+    }
+}
